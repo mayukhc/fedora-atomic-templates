@@ -81,7 +81,7 @@ modules:
         - tmux
         - tuigreet # Console greeter for greetd
         - v4l-utils # Edid-decode for display
-        - https://deploy.totallyacdn.com/desktop-apps/2.24.12/windscribe_2.24.12_amd64_fedora.rpm
+        - https://deploy.totallyacdn.com/desktop-apps/2.25.8/windscribe_2.25.8_amd64_fedora.rpm
         - yazi # fast TUI file explorer
     
     remove:
