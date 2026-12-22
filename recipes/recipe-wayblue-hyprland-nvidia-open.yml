@@ -24,7 +24,6 @@ modules:
     repos:
       copr:
         - atim/starship
-        - alternateved/eza
         - codifryed/CoolerControl 
         - zeno/scrcpy 
         - lihaohong/yazi
@@ -46,6 +45,7 @@ modules:
         - fish
         - greetd
         - gphoto2 # PTP protocol handler to pull photos from older DSLR 
+        - gparted
 
         # Hyprland 
         - hyprlauncher
